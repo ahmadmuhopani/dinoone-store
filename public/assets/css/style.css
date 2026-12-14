@@ -127,3 +127,9 @@ a.more:hover{text-decoration:underline}
 @media (max-width:760px){nav.main.desk{display:none}.menu{display:block}.cols2,.cols3{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:761px){.menu{display:none!important}}
 @media (max-width:760px){.top>div .btn.main{display:none}}
+
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;text-align:center}
+.gal a{display:block}
+.gal img{width:100%;height:auto;border-radius:12px;display:block;background:#fffaf0}
+.tbl.sz table{min-width:0}
+.tbl.sz th,.tbl.sz td{padding:9px 12px}
